@@ -4,6 +4,7 @@
 ![Qt 6](https://img.shields.io/badge/Qt-6-41cd52)
 ![Plasma](https://img.shields.io/badge/KDE_Plasma-6-1d99f3)
 ![Licencia](https://img.shields.io/badge/licencia-MIT-ff5fa2)
+[![QML](https://github.com/Goredisea/nova-sddm/actions/workflows/qml.yml/badge.svg)](https://github.com/Goredisea/nova-sddm/actions/workflows/qml.yml)
 
 Tema de inicio de sesión para **SDDM** con estética de cantante virtual: violeta
 profundo, rosa neón, un lucero con órbita y un formulario limpio que no parece
