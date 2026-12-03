@@ -1,0 +1,19 @@
+name: QML
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    container: archlinux:latest
+    steps:
+      - name: Instalar herramientas
+        run: pacman -Sy --noconfirm --needed git qt6-declarative
+
+      - uses: actions/checkout@v4
+
+      - name: Comprobar el tema
+        run: bash tools/check.sh
