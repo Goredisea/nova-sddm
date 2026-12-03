@@ -1,0 +1,17 @@
+[SddmGreeterTheme]
+Name=Nova
+Name[es]=Nova
+Description=Login oscuro con estética de cantante virtual: violeta, rosa neón y estrellas.
+Description[es]=Login oscuro con estética de cantante virtual: violeta, rosa neón y estrellas.
+Author=ziima
+Copyright=(c) 2026 ziima
+License=MIT
+Type=sddm-theme
+Version=1.0.0
+Website=https://github.com/Goredisea/nova-sddm
+Screenshot=preview.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=nova
+Theme-API=2.0
+QtVersion=6

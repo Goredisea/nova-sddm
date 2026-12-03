@@ -1,0 +1,18 @@
+# Archivos temporales
+*.bak
+*.orig
+*.rej
+*~
+
+# Capturas de pruebas
+docs/tmp/
+/tmp-preview*.png
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Sistema
+.DS_Store
+Thumbs.db
