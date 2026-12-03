@@ -6,6 +6,20 @@ caber en 20–40 minutos y terminar en un commit que funcione.
 Marca la casilla cuando esté hecho y añade la fecha al lado. Si un día no puedes,
 no pasa nada: el objetivo es avanzar, no castigarte.
 
+## Pendiente inmediato
+
+- [ ] Autorizar el scope `workflow` de `gh` y subir el CI que ya está preparado
+      en `.github/workflows/qml.yml`:
+
+      ```bash
+      gh auth refresh -s workflow
+      git add .github
+      git commit -m "CI: comprobar el tema en cada push"
+      git push
+      ```
+
+      Ese workflow instala Qt 6 en un contenedor Arch y ejecuta `tools/check.sh`.
+
 ## Semana 1 — Pulir lo que ya existe
 
 - [ ] **Día 1.** Añadir captura del estado de error (contraseña mala) en `docs/`.
