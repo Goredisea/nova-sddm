@@ -15,6 +15,7 @@ Rectangle {
     property color ink
     property color muted
     property bool capsLock: false
+    property bool numLock: false
     property string message: ""
     property bool busy: false
 
@@ -100,6 +101,12 @@ Rectangle {
                 font.pixelSize: 34
                 font.bold: true
             }
+
+            MouseArea {
+                anchors.fill: parent
+                cursorShape: Qt.PointingHandCursor
+                onClicked: userField.forceActiveFocus()
+            }
         }
 
         Text {
@@ -136,6 +143,10 @@ Rectangle {
             onAccepted: passField.forceActiveFocus()
 
             Keys.onDownPressed: passField.forceActiveFocus()
+            Keys.onEscapePressed: {
+                passField.text = ""
+                root.clearMessage()
+            }
         }
 
         Item {
@@ -165,6 +176,11 @@ Rectangle {
                 }
 
                 onAccepted: root.submit()
+
+                Keys.onEscapePressed: {
+                    text = ""
+                    root.clearMessage()
+                }
             }
 
             Rectangle {
@@ -200,6 +216,14 @@ Rectangle {
             Layout.fillWidth: true
             visible: root.capsLock
             text: "Bloq Mayús está activado"
+            color: "#ffd479"
+            font.pixelSize: 12
+        }
+
+        Text {
+            Layout.fillWidth: true
+            visible: root.numLock
+            text: "Bloq Num está activado"
             color: "#ffd479"
             font.pixelSize: 12
         }

@@ -97,6 +97,7 @@ Item {
                 ink: root.ink
                 muted: root.muted
                 capsLock: keyboard.capsLockState
+                numLock: keyboard.numLockState
 
                 onLoginRequested: function (user, password) {
                     card.clearMessage()

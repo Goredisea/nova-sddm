@@ -14,10 +14,10 @@ no pasa nada: el objetivo es avanzar, no castigarte.
 ## Semana 1 — Pulir lo que ya existe
 
 - [ ] **Día 1.** Añadir captura del estado de error (contraseña mala) en `docs/`.
-- [ ] **Día 2.** Que el reloj no actualice el texto cada segundo si no cambia el minuto.
-- [ ] **Día 3.** Añadir `Escape` para limpiar el campo de contraseña.
-- [ ] **Día 4.** Enfocar el campo de usuario al hacer clic en el avatar.
-- [ ] **Día 5.** Soporte para `NumLock` además de `CapsLock`.
+- [x] **Día 2.** Que el reloj no actualice el texto cada segundo si no cambia el minuto. (2026-12-06)
+- [x] **Día 3.** Añadir `Escape` para limpiar el campo de contraseña. (2026-12-06)
+- [x] **Día 4.** Enfocar el campo de usuario al hacer clic en el avatar. (2026-12-06)
+- [x] **Día 5.** Soporte para `NumLock` además de `CapsLock`. (2026-12-06)
 - [ ] **Día 6.** Animación suave al cambiar entre usuario y contraseña con `Tab`.
 - [ ] **Día 7.** Revisar el tema en 1366x768 y 1920x1080; ajustar tamaños.
 

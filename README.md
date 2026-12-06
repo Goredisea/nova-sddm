@@ -14,10 +14,11 @@ sacado de 2012.
 
 ## ✨ Qué trae
 
-- Reloj grande con fecha, en 24 h o 12 h.
-- Tarjeta de login con avatar generado a partir de la inicial del usuario.
-- Campo de contraseña con botón **Ver / Ocultar**.
-- Aviso cuando **Bloq Mayús** está activado.
+- Reloj grande con fecha, en 24 h o 12 h; solo se repinta al cambiar el minuto.
+- Tarjeta de login con avatar generado a partir de la inicial del usuario. Haz
+  clic en el avatar para volver al campo de usuario.
+- Campo de contraseña con botón **Ver / Ocultar** y **Escape** para limpiarlo.
+- Aviso cuando **Bloq Mayús** o **Bloq Num** están activados.
 - Selector de sesión (Plasma Wayland, X11, etc.).
 - Botones de suspender, hibernar, reiniciar y apagar, respetando lo que permita SDDM.
 - Animación de sacudida y mensaje cuando fallas la contraseña.
