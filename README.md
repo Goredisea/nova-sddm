@@ -12,6 +12,13 @@ sacado de 2012.
 
 ![Nova SDDM](preview.png)
 
+<details>
+<summary>Ver estado de error</summary>
+
+![Error de inicio de sesión](docs/error-state.png)
+
+</details>
+
 ## ✨ Qué trae
 
 - Reloj grande con fecha, en 24 h o 12 h; solo se repinta al cambiar el minuto.

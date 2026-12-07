@@ -13,7 +13,7 @@ no pasa nada: el objetivo es avanzar, no castigarte.
 
 ## Semana 1 — Pulir lo que ya existe
 
-- [ ] **Día 1.** Añadir captura del estado de error (contraseña mala) en `docs/`.
+- [x] **Día 1.** Añadir captura del estado de error (contraseña mala) en `docs/`. (2026-12-07)
 - [x] **Día 2.** Que el reloj no actualice el texto cada segundo si no cambia el minuto. (2026-12-06)
 - [x] **Día 3.** Añadir `Escape` para limpiar el campo de contraseña. (2026-12-06)
 - [x] **Día 4.** Enfocar el campo de usuario al hacer clic en el avatar. (2026-12-06)
