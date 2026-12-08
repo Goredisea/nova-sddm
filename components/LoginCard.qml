@@ -138,6 +138,10 @@ Rectangle {
                 color: "#12ffffff"
                 border.width: 1
                 border.color: userField.activeFocus ? root.accent : "#24ffffff"
+
+                Behavior on border.color {
+                    ColorAnimation { duration: 140; easing.type: Easing.OutCubic }
+                }
             }
 
             onAccepted: passField.forceActiveFocus()
@@ -173,6 +177,10 @@ Rectangle {
                     color: "#12ffffff"
                     border.width: 1
                     border.color: passField.activeFocus ? root.accent : "#24ffffff"
+
+                    Behavior on border.color {
+                        ColorAnimation { duration: 140; easing.type: Easing.OutCubic }
+                    }
                 }
 
                 onAccepted: root.submit()
@@ -236,6 +244,10 @@ Rectangle {
             Layout.preferredHeight: 50
             radius: 14
             opacity: root.busy ? 0.6 : (loginArea.containsMouse ? 0.92 : 1)
+
+            Behavior on opacity {
+                NumberAnimation { duration: 120; easing.type: Easing.OutCubic }
+            }
 
             gradient: Gradient {
                 orientation: Gradient.Horizontal

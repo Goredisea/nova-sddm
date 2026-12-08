@@ -18,7 +18,7 @@ no pasa nada: el objetivo es avanzar, no castigarte.
 - [x] **Día 3.** Añadir `Escape` para limpiar el campo de contraseña. (2026-12-06)
 - [x] **Día 4.** Enfocar el campo de usuario al hacer clic en el avatar. (2026-12-06)
 - [x] **Día 5.** Soporte para `NumLock` además de `CapsLock`. (2026-12-06)
-- [ ] **Día 6.** Animación suave al cambiar entre usuario y contraseña con `Tab`.
+- [x] **Día 6.** Animación suave al cambiar entre usuario y contraseña con `Tab`. (2026-12-08)
 - [ ] **Día 7.** Revisar el tema en 1366x768 y 1920x1080; ajustar tamaños.
 
 ## Semana 2 — Funciones que se notan
