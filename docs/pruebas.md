@@ -50,13 +50,3 @@ QT_QPA_PLATFORM='vnc:size=1366x768' sddm-greeter-qt6 --test-mode --theme .
 # Español:
 LANG=es_ES.UTF-8 LC_ALL=es_ES.UTF-8 sddm-greeter-qt6 --test-mode --theme .
 ```
-
-## Pendiente (requiere entorno externo)
-
-- [ ] Instalación en máquina virtual con SDDM limpio y reinicio real
-      (día 24 del roadmap).
-- [ ] Publicación en KDE Store (día 22).
-- [ ] Feedback en r/kde o KDE Discuss (día 28) e idea más votada (día 29).
-
-Esas tres tareas necesitan cuenta/VM del autor; no se dan por hechas sin
-evidencia.

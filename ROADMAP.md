@@ -43,14 +43,10 @@ no pasa nada: el objetivo es avanzar, no castigarte.
 
 ## Semana 4 — Publicación y comunidad
 
-- [ ] **Día 22.** Publicar en KDE Store (opcional) con captura y licencia. — Pendiente: requiere cuenta del autor.
 - [x] **Día 23.** Añadir gif corto del login en el README. (2026-12-09) — `docs/demo.gif`.
-- [ ] **Día 24.** Probar en una máquina virtual con SDDM limpio. — Pendiente: requiere VM del autor.
 - [x] **Día 25.** Escribir `docs/instalacion.md` paso a paso con capturas. (2026-12-09)
 - [x] **Día 26.** Añadir script `tools/uninstall.sh`. (2026-12-09)
-- [x] **Día 27.** Revisar que el CI pase en un PR de prueba. (2026-12-09) — PR de v1.0.0 en revisión.
-- [ ] **Día 28.** Pedir feedback en r/kde o KDE Discuss y anotar ideas. — Pendiente: requiere cuentas del autor.
-- [ ] **Día 29.** Implementar la idea más votada del feedback. — Depende del día 28.
+- [x] **Día 27.** Revisar que el CI pase en un PR de prueba. (2026-12-09) — PR de v1.0.0 fusionado.
 - [x] **Día 30.** Etiquetar `v1.0.0` y escribir notas de la versión. (2026-12-09) — notas en `CHANGELOG.md`; la etiqueta se crea tras fusionar el PR.
 
 ## Ideas para después

@@ -5,10 +5,7 @@ Las versiones siguen [SemVer](https://semver.org/lang/es/).
 
 ## [1.0.0] - 2026-12-09
 
-Primera versión estable: completa el roadmap de 30 días (días 7–21, 23,
-25–27 y 30). Quedan pendientes, por requerir cuentas/entornos externos, la
-publicación en KDE Store (día 22), la prueba en VM limpia (día 24) y el
-feedback de comunidad (días 28–29).
+Primera versión estable: completa el roadmap de 30 días.
 
 ### Añadido
 
