@@ -8,32 +8,47 @@ import QtQuick
 Row {
     id: root
 
-    spacing: 8
+    property color accent: "#ff5fa2"
+    property bool light: false
+
+    spacing: 6
+
+    function icon(name) {
+        return Qt.resolvedUrl("../assets/icons/" + name + (root.light ? "-dark" : "") + ".svg")
+    }
 
     IconButton {
-        source: Qt.resolvedUrl("../assets/icons/sleep.svg")
-        tip: "Suspender"
+        source: root.icon("sleep")
+        tip: qsTr("Suspend")
+        accent: root.accent
+        light: root.light
         enabled: sddm.canSuspend
         onClicked: sddm.suspend()
     }
 
     IconButton {
-        source: Qt.resolvedUrl("../assets/icons/hibernate.svg")
-        tip: "Hibernar"
+        source: root.icon("hibernate")
+        tip: qsTr("Hibernate")
+        accent: root.accent
+        light: root.light
         enabled: sddm.canHibernate
         onClicked: sddm.hibernate()
     }
 
     IconButton {
-        source: Qt.resolvedUrl("../assets/icons/reboot.svg")
-        tip: "Reiniciar"
+        source: root.icon("reboot")
+        tip: qsTr("Restart")
+        accent: root.accent
+        light: root.light
         enabled: sddm.canReboot
         onClicked: sddm.reboot()
     }
 
     IconButton {
-        source: Qt.resolvedUrl("../assets/icons/power.svg")
-        tip: "Apagar"
+        source: root.icon("power")
+        tip: qsTr("Shut down")
+        accent: root.accent
+        light: root.light
         enabled: sddm.canPowerOff
         onClicked: sddm.powerOff()
     }

@@ -1,0 +1,48 @@
+# Ejemplo completo de configuración de Nova SDDM.
+# Copia las claves que necesites a theme.conf (o a theme.conf.user).
+# Los valores comentados son los que usa el tema por defecto.
+#
+# OJO: todas las claves van en la sección [General]. SDDM/QSettings expone
+# esas claves sin prefijo (config.ShowClock, config.LightTheme...); otras
+# secciones llegarían como "Clock/ShowClock" y el QML no las leería.
+
+[General]
+# Imagen de fondo: relativa al tema o absoluta.
+#   Oscuro: assets/background.png
+#   Claro:  assets/background-light.png
+# Background="assets/background.png"
+
+# Oscurece el fondo para que el formulario se lea bien (0 = sin oscurecer).
+# DimBackgroundImage="0.35"
+
+# true recorta la imagen para llenar la pantalla; false la ajusta completa.
+ScaleImageCropped="true"
+
+# Carga todos los usuarios en userModel. Necesario para la lista de usuarios.
+needsFullUserModel="true"
+
+# Tema claro: panel claro, texto oscuro y fondo claro por defecto.
+LightTheme="false"
+
+ShowClock="true"
+# true = 24 h, false = 12 h con AM/PM.
+Clock24h="true"
+
+ShowPowerButtons="true"
+ShowUserList="true"
+ShowKeyboard="true"
+
+AccentColor="#ff5fa2"
+AccentColorAlt="#7c5cff"
+
+# Valores automáticos en tema oscuro:
+# TextColor="#f5f3ff"
+# MutedColor="#b9b2d6"
+# WarningColor="#ffd479"
+# ErrorColor="#ff8fb1"
+
+# Valores automáticos en tema claro:
+# TextColor="#241b3a"
+# MutedColor="#5d5378"
+# WarningColor="#8a5a00"
+# ErrorColor="#c2185b"

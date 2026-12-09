@@ -11,21 +11,21 @@
       <stop offset="100%" stop-color="#ff5fa2" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#7c5cff" stop-opacity="0.50"/>
+      <stop offset="0%" stop-color="#7c5cff" stop-opacity="0.5"/>
       <stop offset="50%" stop-color="#7c5cff" stop-opacity="0.15"/>
       <stop offset="100%" stop-color="#7c5cff" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
       <stop offset="0%" stop-color="#4ee1ff" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#4ee1ff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#4ee1ff" stop-opacity="0.0"/>
     </radialGradient>
     <linearGradient id="streak" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ff5fa2" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ff5fa2" stop-opacity="0.0"/>
       <stop offset="50%" stop-color="#ffd1e8" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#7c5cff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#7c5cff" stop-opacity="0.0"/>
     </linearGradient>
     <radialGradient id="vignette" cx="50%" cy="45%" r="75%">
-      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#000000" stop-opacity="0.0"/>
       <stop offset="100%" stop-color="#000000" stop-opacity="0.65"/>
     </radialGradient>
     <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
@@ -39,15 +39,15 @@
   <rect width="1920" height="1080" fill="url(#sky)"/>
 
   <!-- nebulosas -->
-  <ellipse cx="380" cy="760" rx="620" ry="520" fill="url(#glowViolet)" filter="url(#soft)"/>
-  <ellipse cx="1520" cy="300" rx="560" ry="480" fill="url(#glowPink)" filter="url(#soft)"/>
-  <ellipse cx="1180" cy="960" rx="420" ry="300" fill="url(#glowCyan)" filter="url(#soft)"/>
+  <ellipse cx="380" cy="760" rx="620" ry="519" fill="url(#glowViolet)" filter="url(#soft)"/>
+  <ellipse cx="1521" cy="300" rx="561" ry="480" fill="url(#glowPink)" filter="url(#soft)"/>
+  <ellipse cx="1181" cy="960" rx="420" ry="300" fill="url(#glowCyan)" filter="url(#soft)"/>
 
   <!-- rayo diagonal -->
   <g transform="rotate(-24 960 540)">
     <rect x="300" y="470" width="1500" height="3" fill="url(#streak)" filter="url(#softSmall)"/>
     <rect x="420" y="500" width="1200" height="1.4" fill="url(#streak)" opacity="0.7"/>
-    <rect x="560" y="440" width="900" height="1" fill="url(#streak)" opacity="0.5"/>
+    <rect x="561" y="440" width="900" height="1" fill="url(#streak)" opacity="0.5"/>
   </g>
 
   <!-- campo de estrellas -->
@@ -203,16 +203,16 @@
 <circle cx="1814.1" cy="628.2" r="1.6" fill="#ffffff" opacity="0.63"/>
 
   <!-- lucero principal con órbita -->
-  <circle cx="1330" cy="332" r="120" fill="url(#glowPink)" filter="url(#soft)"/>
-  <circle cx="1330" cy="332" r="34" fill="#ffe6f2" opacity="0.95"/>
-  <circle cx="1330" cy="332" r="34" fill="url(#glowPink)"/>
-  <ellipse cx="1330" cy="332" rx="130" ry="42" fill="none" stroke="#ffc2df" stroke-width="1.4" opacity="0.55" transform="rotate(-18 1330 332)"/>
-  <ellipse cx="1330" cy="332" rx="168" ry="54" fill="none" stroke="#ff9fcd" stroke-width="0.9" opacity="0.3" transform="rotate(-18 1330 332)"/>
+  <circle cx="1331" cy="332" r="120" fill="url(#glowPink)" filter="url(#soft)"/>
+  <circle cx="1331" cy="332" r="34" fill="#ffe6f2" opacity="0.95"/>
+  <circle cx="1331" cy="332" r="34" fill="url(#glowPink)"/>
+  <ellipse cx="1330.56" cy="331.56" rx="130" ry="42" fill="none" stroke="#ffc2df" stroke-width="1.4" opacity="0.55" transform="rotate(-18 1330.56 331.56)"/>
+  <ellipse cx="1330.56" cy="331.56" rx="168" ry="54" fill="none" stroke="#ff9fcd" stroke-width="0.9" opacity="0.3" transform="rotate(-18 1330.56 331.56)"/>
 
   <!-- segundo lucero -->
   <circle cx="470" cy="300" r="90" fill="url(#glowCyan)" filter="url(#soft)"/>
   <circle cx="470" cy="300" r="12" fill="#d9fbff" opacity="0.9"/>
-  <ellipse cx="470" cy="300" rx="96" ry="30" fill="none" stroke="#a9f2ff" stroke-width="1" opacity="0.35" transform="rotate(22 470 300)"/>
+  <ellipse cx="470.4" cy="300.24" rx="96" ry="30" fill="none" stroke="#a9f2ff" stroke-width="1" opacity="0.35" transform="rotate(22 470.4 300.24)"/>
 
   <rect width="1920" height="1080" fill="url(#vignette)"/>
 </svg>

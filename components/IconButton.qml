@@ -6,28 +6,47 @@ import QtQuick.Controls
  * SPDX-License-Identifier: MIT
  */
 
-Rectangle {
+Item {
     id: root
 
     property string source
     property string tip
+    property color accent: "#ff5fa2"
+    property bool light: false
 
-    width: 44
-    height: 44
-    radius: 14
-
-    color: hover.hovered && root.enabled ? "#20ffffff" : "#12ffffff"
-    border.width: 1
-    border.color: hover.hovered && root.enabled ? "#33ffffff" : "#1cffffff"
-    opacity: root.enabled ? 1 : 0.35
+    width: 40
+    height: 40
+    activeFocusOnTab: enabled
+    Accessible.role: Accessible.Button
+    Accessible.name: root.tip
+    Accessible.focusable: enabled
+    Accessible.focused: root.activeFocus
 
     signal clicked()
 
-    Image {
-        anchors.centerIn: parent
-        source: root.source
-        sourceSize: Qt.size(20, 20)
-        opacity: 0.92
+    Rectangle {
+        anchors.fill: parent
+        radius: 13
+
+        color: root.activeFocus ? Qt.rgba(root.accent.r, root.accent.g, root.accent.b, 0.20)
+                                : (hover.hovered && root.enabled ? (root.light ? "#1a000000" : "#20ffffff")
+                                                                 : (root.light ? "#0d000000" : "#12ffffff"))
+        border.width: 1
+        border.color: root.activeFocus ? root.accent
+                                       : (hover.hovered && root.enabled ? (root.light ? "#33000000" : "#33ffffff")
+                                                                        : (root.light ? "#1f000000" : "#1cffffff"))
+        opacity: root.enabled ? 1 : 0.35
+
+        Behavior on color {
+            ColorAnimation { duration: 120; easing.type: Easing.OutCubic }
+        }
+
+        Image {
+            anchors.centerIn: parent
+            source: root.source
+            sourceSize: Qt.size(20, 20)
+            opacity: 0.92
+        }
     }
 
     HoverHandler {
@@ -36,13 +55,19 @@ Rectangle {
 
     MouseArea {
         anchors.fill: parent
-        cursorShape: Qt.PointingHandCursor
-        onClicked: {
-            if (root.enabled) {
-                root.clicked()
-            }
+        cursorShape: root.enabled ? Qt.PointingHandCursor : Qt.ArrowCursor
+        onClicked: root.activate()
+    }
+
+    function activate() {
+        if (root.enabled) {
+            root.clicked()
         }
     }
+
+    Keys.onReturnPressed: root.activate()
+    Keys.onEnterPressed: root.activate()
+    Keys.onSpacePressed: root.activate()
 
     ToolTip.visible: hover.hovered
     ToolTip.text: root.tip
