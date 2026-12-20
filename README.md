@@ -67,6 +67,8 @@ Cierra sesión y vuelve a entrar para verlo.
 ### Probar sin reiniciar
 
 ```bash
+bash tools/preview.sh /usr/share/sddm/themes/nova
+# o directamente:
 sddm-greeter-qt6 --test-mode --theme /usr/share/sddm/themes/nova
 ```
 

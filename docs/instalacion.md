@@ -31,6 +31,8 @@ renombralo.
 ## 3. Prueba sin cerrar sesión
 
 ```bash
+bash tools/preview.sh /usr/share/sddm/themes/nova
+# o directamente:
 sddm-greeter-qt6 --test-mode --theme /usr/share/sddm/themes/nova
 ```
 
