@@ -1,0 +1,13 @@
+* text=auto
+*.qml text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+*.conf text eol=lf
+*.desktop text eol=lf
+*.ts text eol=lf
+*.xml text eol=lf
+*.yml text eol=lf
+*.svg text eol=lf
+*.png binary
+*.qm binary
+*.gif binary
