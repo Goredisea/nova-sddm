@@ -46,6 +46,10 @@ check_file components/Avatar.qml
 check_file components/GhostButton.qml
 check_file components/IconButton.qml
 check_file tools/uninstall.sh
+check_file tools/preview.sh
+check_file CONTRIBUTING.md
+check_file .editorconfig
+check_file .gitattributes
 check_file translations/es.ts
 check_file translations/es.qm
 
